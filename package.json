@@ -1,0 +1,14 @@
+{
+  "name": "flowcast-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "testnet": "pnpm -C apps/testnet run start",
+    "fund": "pnpm -C apps/testnet run fund"
+  }
+}

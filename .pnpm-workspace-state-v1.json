@@ -1,0 +1,48 @@
+{
+  "lastValidatedTimestamp": 1775556245372,
+  "projects": {
+    "C:\\Users\\sragh\\Desktop\\hackathon\\flowcast": {
+      "name": "flowcast-monorepo",
+      "version": "1.0.0"
+    },
+    "C:\\Users\\sragh\\Desktop\\hackathon\\flowcast\\apps\\api": {
+      "name": "api",
+      "version": "1.0.0"
+    },
+    "C:\\Users\\sragh\\Desktop\\hackathon\\flowcast\\apps\\testnet": {
+      "name": "testnet",
+      "version": "1.0.0"
+    },
+    "C:\\Users\\sragh\\Desktop\\hackathon\\flowcast\\apps\\web": {
+      "name": "web",
+      "version": "1.0.0"
+    }
+  },
+  "pnpmfiles": [],
+  "settings": {
+    "autoInstallPeers": true,
+    "catalogs": {},
+    "dedupeDirectDeps": false,
+    "dedupeInjectedDeps": true,
+    "dedupePeerDependents": true,
+    "dedupePeers": false,
+    "dev": true,
+    "excludeLinksFromLockfile": false,
+    "hoistPattern": [
+      "*"
+    ],
+    "hoistWorkspacePackages": true,
+    "injectWorkspacePackages": false,
+    "linkWorkspacePackages": false,
+    "nodeLinker": "isolated",
+    "optional": true,
+    "peersSuffixMaxLength": 1000,
+    "preferWorkspacePackages": false,
+    "production": true,
+    "publicHoistPattern": [],
+    "workspacePackagePatterns": [
+      "apps/*"
+    ]
+  },
+  "filteredInstall": false
+}
